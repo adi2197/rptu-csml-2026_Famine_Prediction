@@ -1,0 +1,5 @@
+title: Computational Statistics and Machine Learning
+baseurl: "/rptu-csml-2026"
+url: "https://mlgh.net"
+markdown: kramdown
+exclude: [README.md]
